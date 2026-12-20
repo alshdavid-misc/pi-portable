@@ -1,3 +1,5 @@
+> **Deprecated:** This project has been replaced by [portobello](https://github.com/alshlabs/portobello), which provides portable installs of multiple AI tools (including Pi) from a single binary.
+
 # Pi Harness (Portable)
 
 The most reliable way to install the Pi Harness.
